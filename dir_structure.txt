@@ -1,0 +1,654 @@
+文件夹 PATH 列表
+卷序列号为 B91C-5303
+D:.
+│  .gitignore
+│  app.py
+│  dir_structure.txt
+│  LICENSE
+│  mkdocs.yml
+│  pyproject.toml
+│  README.md
+│  requirements.txt
+│  train.py
+│  
+├─.idea
+│  │  .gitignore
+│  │  misc.xml
+│  │  workspace.xml
+│  │  yolov12-main.iml
+│  │  
+│  └─inspectionProfiles
+│          profiles_settings.xml
+│          
+├─assets
+│      tradeoff.svg
+│      tradeoff_turbo.svg
+│      
+├─docker
+│      Dockerfile
+│      Dockerfile-arm64
+│      Dockerfile-conda
+│      Dockerfile-cpu
+│      Dockerfile-jetson-jetpack4
+│      Dockerfile-jetson-jetpack5
+│      Dockerfile-jetson-jetpack6
+│      Dockerfile-jupyter
+│      Dockerfile-python
+│      Dockerfile-runner
+│      
+├─examples
+│  │  heatmaps.ipynb
+│  │  hub.ipynb
+│  │  object_counting.ipynb
+│  │  object_tracking.ipynb
+│  │  README.md
+│  │  tutorial.ipynb
+│  │  
+│  ├─RTDETR-ONNXRuntime-Python
+│  │      main.py
+│  │      README.md
+│  │      
+│  ├─YOLO-Series-ONNXRuntime-Rust
+│  │  │  Cargo.toml
+│  │  │  README.md
+│  │  │  
+│  │  └─src
+│  │          main.rs
+│  │          
+│  ├─YOLOv8-Action-Recognition
+│  │      action_recognition.py
+│  │      readme.md
+│  │      requirements.txt
+│  │      
+│  ├─YOLOv8-CPP-Inference
+│  │      CMakeLists.txt
+│  │      inference.cpp
+│  │      inference.h
+│  │      main.cpp
+│  │      README.md
+│  │      
+│  ├─YOLOv8-LibTorch-CPP-Inference
+│  │      CMakeLists.txt
+│  │      main.cc
+│  │      README.md
+│  │      
+│  ├─YOLOv8-ONNXRuntime
+│  │      main.py
+│  │      README.md
+│  │      
+│  ├─YOLOv8-ONNXRuntime-CPP
+│  │      CMakeLists.txt
+│  │      inference.cpp
+│  │      inference.h
+│  │      main.cpp
+│  │      README.md
+│  │      
+│  ├─YOLOv8-ONNXRuntime-Rust
+│  │  │  Cargo.toml
+│  │  │  README.md
+│  │  │  
+│  │  └─src
+│  │          cli.rs
+│  │          lib.rs
+│  │          main.rs
+│  │          model.rs
+│  │          ort_backend.rs
+│  │          yolo_result.rs
+│  │          
+│  ├─YOLOv8-OpenCV-ONNX-Python
+│  │      main.py
+│  │      README.md
+│  │      
+│  ├─YOLOv8-OpenVINO-CPP-Inference
+│  │      CMakeLists.txt
+│  │      inference.cc
+│  │      inference.h
+│  │      main.cc
+│  │      README.md
+│  │      
+│  ├─YOLOv8-Region-Counter
+│  │      readme.md
+│  │      yolov8_region_counter.py
+│  │      
+│  ├─YOLOv8-SAHI-Inference-Video
+│  │      readme.md
+│  │      yolov8_sahi.py
+│  │      
+│  ├─YOLOv8-Segmentation-ONNXRuntime-Python
+│  │      main.py
+│  │      README.md
+│  │      
+│  └─YOLOv8-TFLite-Python
+│          main.py
+│          README.md
+│          
+├─logs
+│      yolov12l.csv
+│      yolov12m.csv
+│      yolov12n.csv
+│      yolov12s.csv
+│      yolov12x.csv
+│      yolov12_cls_l.csv
+│      yolov12_cls_m.csv
+│      yolov12_cls_n.csv
+│      yolov12_cls_s.csv
+│      yolov12_cls_x.csv
+│      yolov12_seg_l.csv
+│      yolov12_seg_m.csv
+│      yolov12_seg_n.csv
+│      yolov12_seg_s.csv
+│      yolov12_seg_x.csv
+│      yolov12_turbo_l.csv
+│      yolov12_turbo_m.csv
+│      yolov12_turbo_n.csv
+│      yolov12_turbo_s.csv
+│      yolov12_turbo_x.csv
+│      
+├─runs
+│  └─detect
+│      ├─train12
+│      │  │  args.yaml
+│      │  │  labels.jpg
+│      │  │  labels_correlogram.jpg
+│      │  │  results.csv
+│      │  │  train_batch0.jpg
+│      │  │  train_batch1.jpg
+│      │  │  train_batch2.jpg
+│      │  │  
+│      │  └─weights
+│      │          best.pt
+│      │          last.pt
+│      │          
+│      └─train13
+│          │  args.yaml
+│          │  labels.jpg
+│          │  labels_correlogram.jpg
+│          │  results.csv
+│          │  train_batch0.jpg
+│          │  train_batch1.jpg
+│          │  train_batch2.jpg
+│          │  
+│          └─weights
+│                  best.pt
+│                  last.pt
+│                  
+├─tests
+│      conftest.py
+│      test_cli.py
+│      test_cuda.py
+│      test_engine.py
+│      test_exports.py
+│      test_integrations.py
+│      test_python.py
+│      test_solutions.py
+│      __init__.py
+│      
+└─ultralytics
+    │  __init__.py
+    │  
+    ├─assets
+    │      bus.jpg
+    │      zidane.jpg
+    │      
+    ├─cfg
+    │  │  default.yaml
+    │  │  __init__.py
+    │  │  
+    │  ├─datasets
+    │  │      african-wildlife.yaml
+    │  │      Argoverse.yaml
+    │  │      brain-tumor.yaml
+    │  │      carparts-seg.yaml
+    │  │      coco-pose.yaml
+    │  │      coco.yaml
+    │  │      coco128-seg.yaml
+    │  │      coco128.yaml
+    │  │      coco8-pose.yaml
+    │  │      coco8-seg.yaml
+    │  │      coco8.yaml
+    │  │      crack-seg.yaml
+    │  │      dog-pose.yaml
+    │  │      dota8.yaml
+    │  │      DOTAv1.5.yaml
+    │  │      DOTAv1.yaml
+    │  │      GlobalWheat2020.yaml
+    │  │      hand-keypoints.yaml
+    │  │      ImageNet.yaml
+    │  │      lvis.yaml
+    │  │      medical-pills.yaml
+    │  │      Objects365.yaml
+    │  │      open-images-v7.yaml
+    │  │      package-seg.yaml
+    │  │      signature.yaml
+    │  │      SKU-110K.yaml
+    │  │      tiger-pose.yaml
+    │  │      VisDrone.yaml
+    │  │      VOC.yaml
+    │  │      xView.yaml
+    │  │      
+    │  ├─models
+    │  │  │  README.md
+    │  │  │  
+    │  │  ├─11
+    │  │  │      yolo11-cls-resnet18.yaml
+    │  │  │      yolo11-cls.yaml
+    │  │  │      yolo11-obb.yaml
+    │  │  │      yolo11-pose.yaml
+    │  │  │      yolo11-seg.yaml
+    │  │  │      yolo11.yaml
+    │  │  │      
+    │  │  ├─rt-detr
+    │  │  │      rtdetr-l.yaml
+    │  │  │      rtdetr-resnet101.yaml
+    │  │  │      rtdetr-resnet50.yaml
+    │  │  │      rtdetr-x.yaml
+    │  │  │      
+    │  │  ├─v10
+    │  │  │      yolov10b.yaml
+    │  │  │      yolov10l.yaml
+    │  │  │      yolov10m.yaml
+    │  │  │      yolov10n.yaml
+    │  │  │      yolov10s.yaml
+    │  │  │      yolov10x.yaml
+    │  │  │      
+    │  │  ├─v12
+    │  │  │      yolov12.yaml
+    │  │  │      
+    │  │  ├─v3
+    │  │  │      yolov3-spp.yaml
+    │  │  │      yolov3-tiny.yaml
+    │  │  │      yolov3.yaml
+    │  │  │      
+    │  │  ├─v5
+    │  │  │      yolov5-p6.yaml
+    │  │  │      yolov5.yaml
+    │  │  │      
+    │  │  ├─v6
+    │  │  │      yolov6.yaml
+    │  │  │      
+    │  │  ├─v8
+    │  │  │      yolov8-cls-resnet101.yaml
+    │  │  │      yolov8-cls-resnet50.yaml
+    │  │  │      yolov8-cls.yaml
+    │  │  │      yolov8-ghost-p2.yaml
+    │  │  │      yolov8-ghost-p6.yaml
+    │  │  │      yolov8-ghost.yaml
+    │  │  │      yolov8-obb.yaml
+    │  │  │      yolov8-p2.yaml
+    │  │  │      yolov8-p6.yaml
+    │  │  │      yolov8-pose-p6.yaml
+    │  │  │      yolov8-pose.yaml
+    │  │  │      yolov8-rtdetr.yaml
+    │  │  │      yolov8-seg-p6.yaml
+    │  │  │      yolov8-seg.yaml
+    │  │  │      yolov8-world.yaml
+    │  │  │      yolov8-worldv2.yaml
+    │  │  │      yolov8.yaml
+    │  │  │      
+    │  │  └─v9
+    │  │          yolov9c-seg.yaml
+    │  │          yolov9c.yaml
+    │  │          yolov9e-seg.yaml
+    │  │          yolov9e.yaml
+    │  │          yolov9m.yaml
+    │  │          yolov9s.yaml
+    │  │          yolov9t.yaml
+    │  │          
+    │  ├─solutions
+    │  │      default.yaml
+    │  │      
+    │  ├─trackers
+    │  │      botsort.yaml
+    │  │      bytetrack.yaml
+    │  │      
+    │  └─__pycache__
+    │          __init__.cpython-311.pyc
+    │          
+    ├─data
+    │  │  annotator.py
+    │  │  augment.py
+    │  │  base.py
+    │  │  build.py
+    │  │  converter.py
+    │  │  dataset.py
+    │  │  loaders.py
+    │  │  split_dota.py
+    │  │  utils.py
+    │  │  __init__.py
+    │  │  
+    │  ├─scripts
+    │  │      download_weights.sh
+    │  │      get_coco.sh
+    │  │      get_coco128.sh
+    │  │      get_imagenet.sh
+    │  │      
+    │  └─__pycache__
+    │          augment.cpython-311.pyc
+    │          base.cpython-311.pyc
+    │          build.cpython-311.pyc
+    │          converter.cpython-311.pyc
+    │          dataset.cpython-311.pyc
+    │          loaders.cpython-311.pyc
+    │          utils.cpython-311.pyc
+    │          __init__.cpython-311.pyc
+    │          
+    ├─engine
+    │  │  exporter.py
+    │  │  model.py
+    │  │  predictor.py
+    │  │  results.py
+    │  │  trainer.py
+    │  │  tuner.py
+    │  │  validator.py
+    │  │  __init__.py
+    │  │  
+    │  └─__pycache__
+    │          model.cpython-311.pyc
+    │          predictor.cpython-311.pyc
+    │          results.cpython-311.pyc
+    │          trainer.cpython-311.pyc
+    │          validator.cpython-311.pyc
+    │          __init__.cpython-311.pyc
+    │          
+    ├─hub
+    │  │  auth.py
+    │  │  session.py
+    │  │  utils.py
+    │  │  __init__.py
+    │  │  
+    │  ├─google
+    │  │      __init__.py
+    │  │      
+    │  └─__pycache__
+    │          auth.cpython-311.pyc
+    │          session.cpython-311.pyc
+    │          utils.cpython-311.pyc
+    │          __init__.cpython-311.pyc
+    │          
+    ├─models
+    │  │  __init__.py
+    │  │  
+    │  ├─fastsam
+    │  │  │  model.py
+    │  │  │  predict.py
+    │  │  │  utils.py
+    │  │  │  val.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  └─__pycache__
+    │  │          model.cpython-311.pyc
+    │  │          predict.cpython-311.pyc
+    │  │          utils.cpython-311.pyc
+    │  │          val.cpython-311.pyc
+    │  │          __init__.cpython-311.pyc
+    │  │          
+    │  ├─nas
+    │  │  │  model.py
+    │  │  │  predict.py
+    │  │  │  val.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  └─__pycache__
+    │  │          model.cpython-311.pyc
+    │  │          predict.cpython-311.pyc
+    │  │          val.cpython-311.pyc
+    │  │          __init__.cpython-311.pyc
+    │  │          
+    │  ├─rtdetr
+    │  │  │  model.py
+    │  │  │  predict.py
+    │  │  │  train.py
+    │  │  │  val.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  └─__pycache__
+    │  │          model.cpython-311.pyc
+    │  │          predict.cpython-311.pyc
+    │  │          train.cpython-311.pyc
+    │  │          val.cpython-311.pyc
+    │  │          __init__.cpython-311.pyc
+    │  │          
+    │  ├─sam
+    │  │  │  amg.py
+    │  │  │  build.py
+    │  │  │  model.py
+    │  │  │  predict.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  ├─modules
+    │  │  │  │  blocks.py
+    │  │  │  │  decoders.py
+    │  │  │  │  encoders.py
+    │  │  │  │  memory_attention.py
+    │  │  │  │  sam.py
+    │  │  │  │  tiny_encoder.py
+    │  │  │  │  transformer.py
+    │  │  │  │  utils.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          blocks.cpython-311.pyc
+    │  │  │          decoders.cpython-311.pyc
+    │  │  │          encoders.cpython-311.pyc
+    │  │  │          memory_attention.cpython-311.pyc
+    │  │  │          sam.cpython-311.pyc
+    │  │  │          tiny_encoder.cpython-311.pyc
+    │  │  │          transformer.cpython-311.pyc
+    │  │  │          utils.cpython-311.pyc
+    │  │  │          __init__.cpython-311.pyc
+    │  │  │          
+    │  │  └─__pycache__
+    │  │          amg.cpython-311.pyc
+    │  │          build.cpython-311.pyc
+    │  │          model.cpython-311.pyc
+    │  │          predict.cpython-311.pyc
+    │  │          __init__.cpython-311.pyc
+    │  │          
+    │  ├─utils
+    │  │      loss.py
+    │  │      ops.py
+    │  │      __init__.py
+    │  │      
+    │  ├─yolo
+    │  │  │  model.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  ├─classify
+    │  │  │  │  predict.py
+    │  │  │  │  train.py
+    │  │  │  │  val.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          predict.cpython-311.pyc
+    │  │  │          train.cpython-311.pyc
+    │  │  │          val.cpython-311.pyc
+    │  │  │          __init__.cpython-311.pyc
+    │  │  │          
+    │  │  ├─detect
+    │  │  │  │  predict.py
+    │  │  │  │  train.py
+    │  │  │  │  val.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          predict.cpython-311.pyc
+    │  │  │          train.cpython-311.pyc
+    │  │  │          val.cpython-311.pyc
+    │  │  │          __init__.cpython-311.pyc
+    │  │  │          
+    │  │  ├─obb
+    │  │  │  │  predict.py
+    │  │  │  │  train.py
+    │  │  │  │  val.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          predict.cpython-311.pyc
+    │  │  │          train.cpython-311.pyc
+    │  │  │          val.cpython-311.pyc
+    │  │  │          __init__.cpython-311.pyc
+    │  │  │          
+    │  │  ├─pose
+    │  │  │  │  predict.py
+    │  │  │  │  train.py
+    │  │  │  │  val.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          predict.cpython-311.pyc
+    │  │  │          train.cpython-311.pyc
+    │  │  │          val.cpython-311.pyc
+    │  │  │          __init__.cpython-311.pyc
+    │  │  │          
+    │  │  ├─segment
+    │  │  │  │  predict.py
+    │  │  │  │  train.py
+    │  │  │  │  val.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          predict.cpython-311.pyc
+    │  │  │          train.cpython-311.pyc
+    │  │  │          val.cpython-311.pyc
+    │  │  │          __init__.cpython-311.pyc
+    │  │  │          
+    │  │  ├─world
+    │  │  │  │  train.py
+    │  │  │  │  train_world.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          train.cpython-311.pyc
+    │  │  │          __init__.cpython-311.pyc
+    │  │  │          
+    │  │  └─__pycache__
+    │  │          model.cpython-311.pyc
+    │  │          __init__.cpython-311.pyc
+    │  │          
+    │  └─__pycache__
+    │          __init__.cpython-311.pyc
+    │          
+    ├─nn
+    │  │  autobackend.py
+    │  │  tasks.py
+    │  │  __init__.py
+    │  │  
+    │  ├─modules
+    │  │  │  activation.py
+    │  │  │  block.py
+    │  │  │  conv.py
+    │  │  │  head.py
+    │  │  │  transformer.py
+    │  │  │  utils.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  └─__pycache__
+    │  │          block.cpython-311.pyc
+    │  │          conv.cpython-311.pyc
+    │  │          head.cpython-311.pyc
+    │  │          transformer.cpython-311.pyc
+    │  │          utils.cpython-311.pyc
+    │  │          __init__.cpython-311.pyc
+    │  │          
+    │  └─__pycache__
+    │          autobackend.cpython-311.pyc
+    │          tasks.cpython-311.pyc
+    │          __init__.cpython-311.pyc
+    │          
+    ├─solutions
+    │      ai_gym.py
+    │      analytics.py
+    │      distance_calculation.py
+    │      heatmap.py
+    │      object_counter.py
+    │      parking_management.py
+    │      queue_management.py
+    │      region_counter.py
+    │      security_alarm.py
+    │      solutions.py
+    │      speed_estimation.py
+    │      streamlit_inference.py
+    │      trackzone.py
+    │      __init__.py
+    │      
+    ├─trackers
+    │  │  basetrack.py
+    │  │  bot_sort.py
+    │  │  byte_tracker.py
+    │  │  README.md
+    │  │  track.py
+    │  │  __init__.py
+    │  │  
+    │  └─utils
+    │          gmc.py
+    │          kalman_filter.py
+    │          matching.py
+    │          __init__.py
+    │          
+    ├─utils
+    │  │  autobatch.py
+    │  │  benchmarks.py
+    │  │  checks.py
+    │  │  dist.py
+    │  │  downloads.py
+    │  │  errors.py
+    │  │  files.py
+    │  │  instance.py
+    │  │  loss.py
+    │  │  metrics.py
+    │  │  ops.py
+    │  │  patches.py
+    │  │  plotting.py
+    │  │  tal.py
+    │  │  torch_utils.py
+    │  │  triton.py
+    │  │  tuner.py
+    │  │  __init__.py
+    │  │  
+    │  ├─callbacks
+    │  │  │  base.py
+    │  │  │  clearml.py
+    │  │  │  comet.py
+    │  │  │  dvc.py
+    │  │  │  hub.py
+    │  │  │  mlflow.py
+    │  │  │  neptune.py
+    │  │  │  raytune.py
+    │  │  │  tensorboard.py
+    │  │  │  wb.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  └─__pycache__
+    │  │          base.cpython-311.pyc
+    │  │          clearml.cpython-311.pyc
+    │  │          comet.cpython-311.pyc
+    │  │          dvc.cpython-311.pyc
+    │  │          hub.cpython-311.pyc
+    │  │          mlflow.cpython-311.pyc
+    │  │          neptune.cpython-311.pyc
+    │  │          raytune.cpython-311.pyc
+    │  │          tensorboard.cpython-311.pyc
+    │  │          wb.cpython-311.pyc
+    │  │          __init__.cpython-311.pyc
+    │  │          
+    │  └─__pycache__
+    │          autobatch.cpython-311.pyc
+    │          checks.cpython-311.pyc
+    │          dist.cpython-311.pyc
+    │          downloads.cpython-311.pyc
+    │          errors.cpython-311.pyc
+    │          files.cpython-311.pyc
+    │          instance.cpython-311.pyc
+    │          loss.cpython-311.pyc
+    │          metrics.cpython-311.pyc
+    │          ops.cpython-311.pyc
+    │          patches.cpython-311.pyc
+    │          plotting.cpython-311.pyc
+    │          tal.cpython-311.pyc
+    │          torch_utils.cpython-311.pyc
+    │          __init__.cpython-311.pyc
+    │          
+    └─__pycache__
+            __init__.cpython-311.pyc
+            
