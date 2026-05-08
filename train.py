@@ -7,7 +7,7 @@ def main():
 
     # 训练
     results = model.train(
-        data=r"E:\dataset\archive(1)\fire_data.yaml",
+        data=r"E:/dataset/Fire-Smoke.v1-fire-smoke.yolov12/data.yaml",
         epochs=180,          # 100 -> 180
         patience=50,
         batch=8,             # 显存不够可改 6 或 4
@@ -41,7 +41,7 @@ def main():
     print(metrics)
 
     # 推理测试
-    pred_results = model(r"E:\dataset\archive(1)\test\images", conf=0.25)
+    pred_results = model(r"E:\dataset\Fire-Smoke.v1-fire-smoke.yolov12\test\images", conf=0.25)
     pred_results[0].show()
 
 
